@@ -221,7 +221,7 @@ class Rule:
 
     @property
     def confidence(self):
-        return self.full_count / self.antecedent_count if self.antecedent_count else 0.0
+        return self.support / (self.coverage + 2.220446049250313e-16)
 
     @property
     def lift(self):
