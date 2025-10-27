@@ -50,7 +50,7 @@ class Document:
             float: Frequency of the term.
 
         """
-        return self.frequencies[term] / len(self)
+        return float(self.frequencies[term])
 
     def __getitem__(self, i):
         return self.terms[i]
