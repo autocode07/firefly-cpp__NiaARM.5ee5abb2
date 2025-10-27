@@ -113,6 +113,7 @@ class Corpus:
         return sorted(all_terms)
 
     def __getitem__(self, i):
+        """TODO: Implement this function"""
         return self.documents[i]
 
     def __len__(self):
