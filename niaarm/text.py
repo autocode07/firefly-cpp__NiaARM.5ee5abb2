@@ -303,7 +303,6 @@ class NiaARTM(NiaARM):
         solution = x[:-1]
 
         rule = self.build_rule(solution)
-        cut = _cut_point(cut_value, len(rule))
 
         antecedent = rule[:cut]
         consequent = rule[cut:]
@@ -318,7 +317,6 @@ class NiaARTM(NiaARM):
                 self.rules.append(rule)
 
                 if self.logging and fitness > self.best_fitness:
-                    self.best_fitness = fitness
                     print(f'Fitness: {rule.fitness}, ' + ', '.join(
                         [f'{metric.capitalize()}: {metrics[i]}' for i, metric in enumerate(self.metrics)]))
             return fitness
