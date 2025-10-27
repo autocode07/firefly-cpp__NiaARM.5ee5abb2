@@ -50,7 +50,7 @@ class RuleList(UserList):
             float: Min value of metric in rule list.
 
         """
-        return min(self.data, key=lambda x: getattr(x, metric))
+        return min(getattr(rule, metric) for rule in self.data)
 
     def max(self, metric):
         """Get max value of metric.

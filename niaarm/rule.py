@@ -221,7 +221,8 @@ class Rule:
 
     @property
     def confidence(self):
-        return self.full_count / self.antecedent_count if self.antecedent_count else 0.0
+        """TODO: Implement this function"""
+        pass
 
     @property
     def lift(self):
