@@ -116,6 +116,7 @@ class Corpus:
         return self.documents[i]
 
     def __len__(self):
+        """TODO: Implement this function"""
         return len(self.documents)
 
     @classmethod
