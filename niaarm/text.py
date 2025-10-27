@@ -280,11 +280,6 @@ class NiaARTM(NiaARM):
         'support', 'confidence', 'coverage', 'interestingness', 'comprehensibility', 'inclusion', 'rhs_support', 'aws'
     )
 
-    def __init__(self, max_terms, terms, transactions, metrics, threshold=0, logging=False):
-        super().__init__(max_terms + 1, terms, transactions, metrics, logging)
-        self.max_terms = max_terms
-        self.threshold = threshold
-
     def build_rule(self, vector):
         terms = [self.features[int(val * (self.num_features - 1))] for val in vector]
 
@@ -324,3 +319,8 @@ class NiaARTM(NiaARM):
             return fitness
         else:
             return -1.0
+
+    def __init__(self, max_terms, terms, transactions, metrics, threshold=0, logging=False):
+        super().__init__(max_terms + 1, terms, transactions, metrics, logging)
+        self.max_terms = max_terms
+        self.threshold = threshold
