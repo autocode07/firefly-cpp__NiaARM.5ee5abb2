@@ -228,10 +228,6 @@ class Rule:
         return self.support / (self.coverage * self.rhs_support)
 
     @property
-    def coverage(self):
-        return self.antecedent_count / self.num_transactions
-
-    @property
     def conviction(self):
         return (1 - self.rhs_support) / (1 - self.confidence + 2.220446049250313e-16)
 
@@ -265,6 +261,3 @@ class Rule:
 
     def __eq__(self, other):
         return self.antecedent == other.antecedent and self.consequent == other.consequent
-
-    def __repr__(self):
-        return f'{self.antecedent} => {self.consequent}'
