@@ -240,6 +240,7 @@ class TextRule(Rule):
 
     @property
     def amplitude(self):
+        """TODO: Implement this function"""
         return np.nan
 
     @property
