@@ -53,6 +53,7 @@ class Document:
         return self.frequencies[term] / len(self)
 
     def __getitem__(self, i):
+        """TODO: Implement this function"""
         return self.terms[i]
 
     def __contains__(self, term):
